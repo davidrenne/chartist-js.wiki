@@ -1,0 +1,1 @@
+Notes.  Need to iterate on fork and if there is a succession of all null series in one bar graph, remove it completely from the output.
